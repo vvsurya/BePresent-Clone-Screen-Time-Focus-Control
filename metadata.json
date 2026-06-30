@@ -1,0 +1,6 @@
+{
+  "name": "BePresent",
+  "description": "Screen time control, focus timer, and gamified productivity app with rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
